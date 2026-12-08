@@ -9,7 +9,7 @@ technologies:
   - Engineering Design
 featured: true
 
-image: /assets/images/pedestrian-bridge/part-h.jpg
+image: /assets/images/part-h.jpg
 imagealt: Final lightweight pedestrian truss bridge design
 
 ---
@@ -61,7 +61,7 @@ A symmetric Pratt-style configuration was selected because its interior diagonal
 
 Total member length for both trusses: approximately 103.424 m using rounded member lengths.
 
-![Initial sketches and dimensioned truss geometry]({{ '/assets/images/pedestrian-bridge/part-a.jpg' | relative_url }})
+![Initial sketches and dimensioned truss geometry]({{ '/assets/images/part-a.jpg' | relative_url }})
 
 ## B. Loading and Support Reactions
 
@@ -78,7 +78,7 @@ The 30 kN pedestrian load is divided equally between the two longitudinal trusse
 | Ay | 7.50 |
 | Gy | 7.50 |
 
-![Initial free-body diagram and support reactions]({{ '/assets/images/pedestrian-bridge/part-b.jpg' | relative_url }})
+![Initial free-body diagram and support reactions]({{ '/assets/images/part-b.jpg' | relative_url }})
 
 ## C. Member Force Analysis
 
@@ -100,7 +100,7 @@ The method of joints was used to calculate the axial member forces. Unknown forc
 
 The maximum tensile force is 8 kN and the maximum compressive force is 9 kN. The longer end diagonals also require special attention because buckling resistance depends on member length.
 
-![Method of joints calculations]({{ '/assets/images/pedestrian-bridge/part-c.jpg' | relative_url }})
+![Method of joints calculations]({{ '/assets/images/part-c.jpg' | relative_url }})
 
 ## D. Initial Design: Solid Steel Members
 
@@ -136,7 +136,7 @@ Axial stress was calculated using force divided by cross-sectional area. Euler b
 
 The initial design was rejected because the end diagonals were predicted to buckle even before reaching the yield strength. Increasing the solid diameter would add material, so a hollow cross-section was investigated instead. Deflection was not evaluated for the rejected iteration.
 
-![Initial cross-section, stress, buckling and mass calculations]({{ '/assets/images/pedestrian-bridge/part-d.jpg' | relative_url }})
+![Initial cross-section, stress, buckling and mass calculations]({{ '/assets/images/part-d.jpg' | relative_url }})
 
 ## E. Improved Design: Hollow Steel Members
 
@@ -166,7 +166,7 @@ The second iteration retains the original geometry but replaces the solid rods w
 
 The improved design satisfies the preliminary strength requirements under pedestrian loading alone. The selected dimensions are a successful trial, not a demonstrated global minimum-mass solution.
 
-![Improved cross-section, stress, buckling and mass calculations]({{ '/assets/images/pedestrian-bridge/part-e.jpg' | relative_url }})
+![Improved cross-section, stress, buckling and mass calculations]({{ '/assets/images/part-e.jpg' | relative_url }})
 
 ### Design Iteration Comparison
 
@@ -230,7 +230,7 @@ The method of joints was repeated with the updated loads. The member previously 
 | IJ, JK | 2 | 9.00 | 9.98 | C |
 | JD | 1 | 0 | 0.093 | C |
 
-![Self-weight, updated free-body diagram and member force calculations]({{ '/assets/images/pedestrian-bridge/part-f.jpg' | relative_url }})
+![Self-weight, updated free-body diagram and member force calculations]({{ '/assets/images/part-f.jpg' | relative_url }})
 
 ## G. Vertical Deflection Analysis
 
@@ -264,7 +264,7 @@ Contributions were independently recomputed using unrounded member lengths and f
 
 An additional numerical joint-equilibrium and unit-load check confirms that D has the largest downward deflection among the deck joints. The calculated maximum of 2.57 mm is below the allowable 25 mm.
 
-![Virtual free-body diagram, unit-load member forces and deflection calculation]({{ '/assets/images/pedestrian-bridge/part-g.jpg' | relative_url }})
+![Virtual free-body diagram, unit-load member forces and deflection calculation]({{ '/assets/images/part-g.jpg' | relative_url }})
 
 ## H. Final Design Verification
 
@@ -289,7 +289,7 @@ The final strength checks use the combined pedestrian and member self-weight loa
 | Longitudinal truss mass | Minimize | 302.9 kg |
 | Mass reduction | — | 47.22% |
 
-![Final strength verification calculations and dimensioned design drawing]({{ '/assets/images/pedestrian-bridge/part-h.jpg' | relative_url }})
+![Final strength verification calculations and dimensioned design drawing]({{ '/assets/images/part-h.jpg' | relative_url }})
 
 
 ## Conclusion and Engineering Recommendations
