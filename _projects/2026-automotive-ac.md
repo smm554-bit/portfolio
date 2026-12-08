@@ -1,16 +1,15 @@
 ---
 layout: project
-title: Lightweight Pedestrian Truss Bridge Design
-description: Structural analysis and optimization of a pedestrian truss bridge to minimize material weight while satisfying strength and deflection requirements.
+title: Automotive Air Conditioning System Redesign
+description: Thermodynamic analysis of an automotive air conditioning system converting from R-134a to R-1234yf refrigerant.
 technologies:
-  - Statics
-  - Mechanics of Solids
-  - Structural Analysis
-  - Engineering Design
+  - Thermodynamics
+  - Thermal Systems
+  - Engineering Analysis
 featured: true
 
-image: /assets/images/pedestrian-bridge/part-h.jpg
-imagealt: Final lightweight pedestrian truss bridge design
+image: /assets/images/ac-system.jpg
+imagealt: Vapor-compression refrigeration cycle schematic
 
 ---
 

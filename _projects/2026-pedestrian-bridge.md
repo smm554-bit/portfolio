@@ -1,6 +1,17 @@
 ---
-title: "Lightweight Pedestrian Truss Bridge"
-date: 2026-12-07
+layout: project
+title: Lightweight Pedestrian Truss Bridge Design
+description: Structural analysis and optimization of a pedestrian truss bridge to minimize material weight while satisfying strength and deflection requirements.
+technologies:
+  - Statics
+  - Mechanics of Solids
+  - Structural Analysis
+  - Engineering Design
+featured: true
+
+image: /assets/images/pedestrian-bridge/part-h.jpg
+imagealt: Final lightweight pedestrian truss bridge design
+
 ---
 
 **ENGRD 2020 – Statics and Mechanics of Solids | Fall 2026**
