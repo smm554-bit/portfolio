@@ -298,9 +298,4 @@ The hollow circular member design is preferable to the initial solid member desi
 
 Further improvements could involve varying cross-sections according to the force and buckling requirements of each member rather than using one uniform size. A subsequent design stage should verify the actual tubing grade, connection capacity, local buckling, lateral bracing, out-of-plane stability, deck and transverse member weights, and additional applicable bridge loads. This is a conceptual classroom design rather than a construction-ready bridge. The reported mass includes only the two longitudinal trusses.
 
-## References
 
-- Cornell University, ENGRD 2020, Fall 2026, Portfolio Problem: Pedestrian Bridge.
-- ENGRD 2020 course textbook, material properties table (U.S. customary units), Structural Steel (ASTM A36). [Add textbook title, edition and page number.]
-- Course notes: method of joints, axial stress, and factor of safety. [Add relevant lecture references.]
-- Euler buckling and unit-load method: [Add the actual reference consulted and verified for these methods.]
